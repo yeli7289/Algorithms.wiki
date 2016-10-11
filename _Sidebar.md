@@ -1,5 +1,6 @@
 # DFS
 [N-Queens](https://github.com/yeli7289/Algorithms/wiki/N-Queens)
+
 [N-Queens 2](https://github.com/yeli7289/Algorithms/wiki/N-Queens-2)
 # BFS
 # Tree
