@@ -5,6 +5,7 @@
 * [Generate-Paraentheses](https://github.com/yeli7289/Algorithms/wiki/Generate-Parentheses)
 * [Sudoku-Solver](https://github.com/yeli7289/Algorithms/wiki/Sudoku-Solver)
 * [Word-Search](https://github.com/yeli7289/Algorithms/wiki/Word-Search)
+
 ## BFS
 ## Tree
 ## Linked List
