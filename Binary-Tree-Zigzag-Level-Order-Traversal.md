@@ -15,7 +15,7 @@ return its zigzag level order traversal as:
   [15,7]
 ]
 # Analysis
-Similar to [Binary Tree Level Order Traversal](), use level to determine whether to reverse the sequence or not
+Similar to [Binary Tree Level Order Traversal](https://github.com/yeli7289/Algorithms/wiki/Binary-Tree-Level-Order-Traversal), use level to determine whether to reverse the sequence or not
 # Code
 ```
 # Definition for a binary tree node.
