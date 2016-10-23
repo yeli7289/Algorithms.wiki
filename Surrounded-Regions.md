@@ -5,14 +5,20 @@ A region is captured by flipping all 'O's into 'X's in that surrounded region.
 
 For example,
 X X X X
+
 X O O X
+
 X X O X
+
 X O X X
 After running your function, the board should be:
 
 X X X X
+
 X X X X
+
 X X X X
+
 X O X X
 # Analysis
 Searching start from the "O" on the boulder to every "O" that it can connect to. 
